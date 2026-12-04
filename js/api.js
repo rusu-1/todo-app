@@ -7,7 +7,6 @@ export async function fetchTasks() {
   if (!response.ok) {
     throw new Error("Request failed");
   }
-
   const data = await response.json();
 
   // this API calls the title "todo", so we rename it to "title"
